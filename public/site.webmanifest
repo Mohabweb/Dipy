@@ -1,0 +1,22 @@
+{
+  "name": "Dipy Burger — More Than Just Grill",
+  "short_name": "Dipy Burger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#B30B14",
+  "theme_color": "#C40807",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

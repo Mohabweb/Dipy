@@ -1,0 +1,45 @@
+:root {
+  /* Core Palette (Taste Mood reference + Dipy logo) */
+  --color-red: #B30B14;
+  --color-deep-red: #7E0710;
+  --color-brand-red: #C40807;
+  --color-cream: #FFF1DC;
+  --color-cream-soft: #FFF7EB;
+  --color-orange: #F47B20;
+  --color-ink: #2A0507;
+  --color-white: #FFFFFF;
+
+  /* Dynamic sauce accent (updated interactively in M5) */
+  --color-sauce-accent: var(--color-orange);
+
+  /* Typography */
+  --font-display-en: 'Titan One', 'Bagel Fat One', 'Rammetto One', cursive, sans-serif;
+  --font-body-en: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-display-ar: 'Lalezar', 'Cairo', system-ui, sans-serif;
+  --font-body-ar: 'Cairo', system-ui, sans-serif;
+
+  --font-display: var(--font-display-en);
+  --font-body: var(--font-body-en);
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --radius-pill: 9999px;
+  --radius-card: 24px;
+  --radius-hero: 32px;
+
+  /* Poster borders & shadows */
+  --border-ink: 2.5px solid var(--color-ink);
+  --shadow-poster: 0 6px 0 var(--color-ink);
+  --shadow-poster-sm: 0 4px 0 var(--color-ink);
+  --shadow-float: 0 18px 40px rgba(42, 5, 7, 0.28);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[lang='ar'] {
+  --font-display: var(--font-display-ar);
+  --font-body: var(--font-body-ar);
+}

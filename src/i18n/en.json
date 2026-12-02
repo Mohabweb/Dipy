@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "story": "Our Story",
+    "menu": "Menu",
+    "sauces": "Sauces",
+    "findUs": "Find Us",
+    "orderNow": "Order on Talabat",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "cartLabel": "Shopping cart",
+    "switchLang": "العربية",
+    "switchLangAria": "Switch language to Arabic"
+  },
+  "hero": {
+    "badge": "CHARCOAL GRILLED",
+    "headlineLine1": "CHARCOAL GRILLED.",
+    "headlineLine2": "PROPERLY DIPPED.",
+    "ctaPrimary": "Order on Talabat",
+    "ctaSecondary": "Explore menu"
+  },
+  "footer": {
+    "headline": "MORE THAN JUST GRILL.",
+    "orderTitle": "Order & Delivery",
+    "visitTitle": "Find Us",
+    "followTitle": "Follow Dipy",
+    "directions": "Get directions",
+    "talabatCta": "Order on Talabat",
+    "whatsappCta": "WhatsApp Order",
+    "callLandline": "Call Hotline",
+    "hoursLabel": "Hours",
+    "rights": "© {year} Dipy Burger · Sidi Bishr Bahary, Alexandria.",
+    "disclaimer": "Prices in LE. Final order total confirmed on WhatsApp or phone."
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "currency": "LE"
+  }
+}

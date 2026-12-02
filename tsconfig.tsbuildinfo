@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/brandlogo.tsx","./src/components/footer.tsx","./src/components/navbar.tsx","./src/config/brand.ts","./src/i18n/usetranslation.ts","./src/stores/useappstore.ts"],"version":"5.9.3"}

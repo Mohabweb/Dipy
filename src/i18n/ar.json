@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "story": "قصتنا",
+    "menu": "المنيو",
+    "sauces": "الصوصات",
+    "findUs": "موقعنا",
+    "orderNow": "اطلب من طلبات",
+    "openMenu": "فتح قائمة التنقل",
+    "closeMenu": "إغلاق قائمة التنقل",
+    "cartLabel": "سلة الطلبات",
+    "switchLang": "EN",
+    "switchLangAria": "التبديل إلى اللغة الإنجليزية"
+  },
+  "hero": {
+    "badge": "مشوي على الفحم",
+    "headlineLine1": "مشوي على الفحم.",
+    "headlineLine2": "مغطس في الصوص.",
+    "ctaPrimary": "اطلب من طلبات",
+    "ctaSecondary": "استكشف المنيو"
+  },
+  "footer": {
+    "headline": "مش مجرد جريل.",
+    "orderTitle": "الطلب والتوصيل",
+    "visitTitle": "العنوان",
+    "followTitle": "تابع ديبي",
+    "directions": "الاتجاهات على الخريطة",
+    "talabatCta": "اطلب من طلبات",
+    "whatsappCta": "اطلب عبر واتساب",
+    "callLandline": "اتصل بالفرع",
+    "hoursLabel": "مواعيد العمل",
+    "rights": "© {year} ديبي برجر · سيدي بشر بحري، الإسكندرية.",
+    "disclaimer": "الأسعار بالجنيه المصري. يتم تأكيد السعر النهائي عبر واتساب أو الهاتف."
+  },
+  "common": {
+    "skipToContent": "تخطي إلى المحتوى الرئيسي",
+    "currency": "ج.م"
+  }
+}
