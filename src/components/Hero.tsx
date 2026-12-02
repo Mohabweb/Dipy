@@ -1,4 +1,3 @@
-import type { ReactNode } from 'react';
 import { ArrowRight, Flame } from 'lucide-react';
 import { BRAND } from '../config/brand';
 import { useTranslation } from '../i18n/useTranslation';
@@ -10,12 +9,7 @@ import { ScrollVelocity } from './reactbits/ScrollVelocity';
 import { StickerPill, StickerSeal } from './StickerBadge';
 import './Hero.css';
 
-interface HeroProps {
-  /** Optional 3D burger canvas slot injected in Milestone 3 */
-  burger3DSlot?: ReactNode;
-}
-
-export function Hero({ burger3DSlot }: HeroProps) {
+export function Hero() {
   const { lang, isRtl, t } = useTranslation();
 
   return (
@@ -99,7 +93,7 @@ export function Hero({ burger3DSlot }: HeroProps) {
               </div>
             </div>
 
-            {/* Center Visual (2D LCP photo or 3D burger slot) */}
+            {/* Center Visual: Real Dipy Burger photo */}
             <div className="hero-center-visual">
               <StickerPill
                 topLine={t.hero.tiltTagTop}
@@ -107,34 +101,30 @@ export function Hero({ burger3DSlot }: HeroProps) {
                 className="hero-tilt-pill"
               />
 
-              {burger3DSlot ? (
-                burger3DSlot
-              ) : (
-                <div className="hero-burger-frame">
-                  <picture>
-                    <source srcSet="/images/hero-burger.avif" type="image/avif" />
-                    <source
-                      srcSet="/images/hero-burger-480.webp 480w, /images/hero-burger.webp 800w"
-                      sizes="(max-width: 480px) 260px, 350px"
-                      type="image/webp"
-                    />
-                    <img
-                      src="/images/hero-burger.webp"
-                      alt={
-                        lang === 'ar'
-                          ? 'برجر ديبي المشوي على الفحم مع صوص الشيدر والموتزاريلا'
-                          : 'Dipy Burger double charcoal-grilled beef burger with melted cheddar and mozzarella sticks'
-                      }
-                      width={800}
-                      height={900}
-                      fetchPriority="high"
-                    />
-                  </picture>
-                  <span className="hero-hover-chip">
-                    <ShinyText text={t.hero.hoverHint} />
-                  </span>
-                </div>
-              )}
+              <div className="hero-burger-frame">
+                <picture>
+                  <source srcSet="/images/hero-burger.avif" type="image/avif" />
+                  <source
+                    srcSet="/images/hero-burger-480.webp 480w, /images/hero-burger.webp 800w"
+                    sizes="(max-width: 480px) 260px, 350px"
+                    type="image/webp"
+                  />
+                  <img
+                    src="/images/hero-burger.webp"
+                    alt={
+                      lang === 'ar'
+                        ? 'برجر ديبي المشوي على الفحم مع صوص الشيدر والموتزاريلا'
+                        : 'Dipy Burger double charcoal-grilled beef burger with melted cheddar and mozzarella sticks'
+                    }
+                    width={800}
+                    height={900}
+                    fetchPriority="high"
+                  />
+                </picture>
+                <span className="hero-hover-chip">
+                  <ShinyText text={t.hero.hoverHint} />
+                </span>
+              </div>
             </div>
 
             {/* End Floating Signature Pill */}

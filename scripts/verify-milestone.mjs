@@ -87,14 +87,32 @@ async function main() {
 
         await page.goto(BASE_URL, { waitUntil: 'networkidle' });
         await page.evaluate(() => document.fonts.ready);
-        await page.waitForTimeout(400);
+        await page.waitForTimeout(900);
 
         const docMeta = await page.evaluate(() => ({
           lang: document.documentElement.lang,
           dir: document.documentElement.dir,
-          overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth
+          overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+          canvasCount: document.querySelectorAll('canvas').length
         }));
         console.log(`${milestone} [${lang}/${vp.name}] ->`, docMeta);
+
+        if (milestone === 'm3' && lang === 'en' && vp.name === 'desktop-1440') {
+          const fps = await page.evaluate(
+            () =>
+              new Promise((resolve) => {
+                let frames = 0;
+                const start = performance.now();
+                function step() {
+                  frames++;
+                  if (performance.now() - start >= 1000) resolve(frames);
+                  else requestAnimationFrame(step);
+                }
+                requestAnimationFrame(step);
+              })
+          );
+          console.log(`m3 measured FPS (1s): ${fps}`);
+        }
 
         await page.screenshot({
           path: path.join(SCREENSHOTS_DIR, `${milestone}-${lang}-${vp.name}.png`),
@@ -103,6 +121,23 @@ async function main() {
 
         await context.close();
       }
+    }
+
+    if (milestone === 'm3') {
+      const fbCtx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+      const fbPage = await fbCtx.newPage();
+      fbPage.on('pageerror', (err) => errors.push(`[m3 fallback pageerror] ${err.message}`));
+      await fbPage.goto(`${BASE_URL}?force2d=1`, { waitUntil: 'networkidle' });
+      await fbPage.waitForTimeout(400);
+      const fbCheck = await fbPage.evaluate(() => ({
+        hasFallbackImg: Boolean(document.querySelector('.hero-burger-frame img')),
+        webglCanvasCount: document.querySelectorAll('.hero-3d-stage canvas').length
+      }));
+      console.log('m3 [low-end ?force2d=1 fallback] ->', fbCheck);
+      if (!fbCheck.hasFallbackImg || fbCheck.webglCanvasCount !== 0) {
+        errors.push(`Low-end fallback check failed: ${JSON.stringify(fbCheck)}`);
+      }
+      await fbCtx.close();
     }
 
     await browser.close();

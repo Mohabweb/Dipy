@@ -124,7 +124,42 @@ html[lang='ar'] .hero-secondary-link {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: clamp(290px, 34vw, 390px);
+  min-height: clamp(300px, 36vw, 410px);
+}
+
+.hero-3d-wrapper {
+  position: relative;
+  width: clamp(270px, 32vw, 390px);
+  height: clamp(300px, 36vw, 410px);
+  cursor: grab;
+}
+
+.hero-3d-wrapper:active {
+  cursor: grabbing;
+}
+
+.hero-3d-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+}
+
+.hero-3d-tooltip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 12;
+  pointer-events: none;
+  background: var(--color-orange);
+  color: var(--color-ink);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.78rem;
+  box-shadow: var(--shadow-poster-sm);
+  white-space: nowrap;
 }
 
 .hero-burger-frame {
