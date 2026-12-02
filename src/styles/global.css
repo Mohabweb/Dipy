@@ -73,6 +73,8 @@ a {
   padding-inline: var(--gutter);
 }
 
+.mobile-order-bar { display:none; }
+
 /* Halftone dot background (pure CSS, zero WebGL) */
 .bg-halftone {
   background-color: var(--color-cream);
@@ -173,4 +175,9 @@ html[dir='rtl'] .btn-pill:hover .btn-arrow {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+@media (max-width: 620px) {
+  .mobile-order-bar { position:fixed; z-index:70; inset-inline:16px; inset-block-end:14px; display:flex; align-items:center; justify-content:center; gap:9px; border:var(--border-ink); border-radius:var(--radius-pill); background:var(--color-brand-red); color:var(--color-cream); padding:13px 18px; font-weight:800; box-shadow:var(--shadow-poster); cursor:pointer; }
+  .mobile-order-bar b { min-width:22px; height:22px; display:grid; place-items:center; border-radius:50%; background:var(--color-orange); color:var(--color-ink); font-size:.8rem; }
 }

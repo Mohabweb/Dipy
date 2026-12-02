@@ -1,0 +1,1 @@
+.tilted-card { transform: perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); transition: transform .25s ease; will-change: transform; }
