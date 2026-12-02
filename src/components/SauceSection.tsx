@@ -1,0 +1,7 @@
+import { useState, type CSSProperties } from 'react';
+import { Droplets } from 'lucide-react';
+import { useTranslation } from '../i18n/useTranslation';
+import './SauceSection.css';
+
+const sauces = [{ en: 'SMOKY FIRE', ar: 'سموكي فاير', color: '#F47B20', note: 'Sweet heat' }, { en: 'BOSTON SMOKE', ar: 'بوسطن سموك', color: '#B30B14', note: 'Deep & smoky' }, { en: 'CHEDDAR DIP', ar: 'تشيدر ديب', color: '#F5B335', note: 'Extra cheesy' }];
+export function SauceSection() { const { lang } = useTranslation(); const [active, setActive] = useState(0); const sauce = sauces[active]; return <section id="sauces" className="sauce-section section-pad" style={{ '--sauce': sauce.color } as CSSProperties}><div className="container sauce-grid"><div><span className="eyebrow">{lang === 'ar' ? 'غمّسها' : 'DIP IT'}</span><h2 className="display-title">{lang === 'ar' ? 'الصوص هو البطل.' : 'SAUCE IS THE HERO.'}</h2><p>{lang === 'ar' ? 'اختار الصوص المميز وخلّي كل لقمة أحلى.' : 'Pick the signature sauce that makes every bite hit different.'}</p><div className="sauce-picker">{sauces.map((item, i) => <button key={item.en} className={i === active ? 'is-active' : ''} onClick={() => setActive(i)}><span style={{ background: item.color }}/>{lang === 'ar' ? item.ar : item.en}</button>)}</div></div><div className="sauce-jar"><Droplets size={38}/><span>{lang === 'ar' ? sauce.ar : sauce.en}</span><strong>{sauce.note}</strong></div></div></section>; }
