@@ -74,6 +74,11 @@ a {
 }
 
 .mobile-order-bar { display:none; }
+.cart-flight{position:fixed;z-index:9999;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--color-orange);border:2px solid var(--color-ink);font-size:22px;pointer-events:none;box-shadow:0 3px 0 var(--color-ink)}
+.cart-plus-one{position:fixed;z-index:10000;color:var(--color-brand-red);font-weight:900;pointer-events:none;animation:cart-plus-one .65s var(--ease-out) forwards}
+@keyframes cart-plus-one{0%{opacity:0;transform:translate(-50%,0) scale(.7)}25%{opacity:1}100%{opacity:0;transform:translate(-50%,-32px) scale(1.1)}}
+.cart-arrival{animation:cart-arrival .5s var(--ease-spring)}
+@keyframes cart-arrival{0%{transform:scale(1)}45%{transform:scale(1.2) rotate(-6deg)}100%{transform:scale(1)}}
 
 /* Halftone dot background (pure CSS, zero WebGL) */
 .bg-halftone {
@@ -178,6 +183,8 @@ html[dir='rtl'] .btn-pill:hover .btn-arrow {
 }
 
 @media (max-width: 620px) {
-  .mobile-order-bar { position:fixed; z-index:70; inset-inline:16px; inset-block-end:14px; display:flex; align-items:center; justify-content:center; gap:9px; border:var(--border-ink); border-radius:var(--radius-pill); background:var(--color-brand-red); color:var(--color-cream); padding:13px 18px; font-weight:800; box-shadow:var(--shadow-poster); cursor:pointer; }
-  .mobile-order-bar b { min-width:22px; height:22px; display:grid; place-items:center; border-radius:50%; background:var(--color-orange); color:var(--color-ink); font-size:.8rem; }
+  .mobile-order-bar { position:fixed; z-index:70; inset-inline:10px; inset-block-end:14px; display:flex; align-items:stretch; justify-content:space-around; border:var(--border-ink); border-radius:var(--radius-pill); background:var(--color-brand-red); color:var(--color-cream); box-shadow:var(--shadow-poster); overflow:hidden; }
+  .mobile-order-bar a,.mobile-order-bar button { display:flex; align-items:center; justify-content:center; gap:6px; border:0; background:transparent; color:inherit; padding:12px 11px; font-weight:800; font-size:.78rem; cursor:pointer; }
+  .mobile-order-bar button { border-inline:1px solid rgba(255,241,220,.35); }
+  .mobile-order-bar b { min-width:20px; height:20px; display:grid; place-items:center; border-radius:50%; background:var(--color-orange); color:var(--color-ink); font-size:.75rem; }
 }

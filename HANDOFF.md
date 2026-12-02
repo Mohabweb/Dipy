@@ -20,7 +20,7 @@
 - **Missing menu photos**: Only 2 real photos exist (`grabfy-DfpdpbjRX0d-1.jpg` -> `dip-in-dipy`, `grabfy-DgPq6ZLRUPL-1.jpg` -> `tender-box`). Menu item images (`/images/menu/{slug}.webp`) for Milestone 4 are not generated yet.
 - **Opening hours**: Placeholder in `src/config/brand.ts` (`TODO`).
 - **Buffalo Chicken description**: `dipy_burger.txt` describes it as charcoal-grilled beef; confirm with owner.
-- **Milestones remaining**: M4 (Menu UI + placeholders + detail drawer), M5 (Scroll story + Dip It sauces), M6 (Cart drawer + WhatsApp order + mobile bottom bar), M7 (Gallery + Map + Why Dipy), M8 (SEO JSON-LD, Lighthouse, `vercel.json`), M9 (`NOTES.md`).
+- **Milestones remaining**: Completed through M9. Revision 2 updates contact, checkout, dish photography, fly-to-cart, and map embed.
 
 ## Exact Next Step
 Start **Milestone 4**: generate `/public/images/menu/{slug}.webp` (2 real photos + 20 stylized SVG/Sharp poster placeholders), add `TiltedCard` in `src/components/reactbits/`, and build `MenuSection` + `ItemDetailDrawer` wired to `src/data/menu.json` and `/docs/ux-notes.md`.

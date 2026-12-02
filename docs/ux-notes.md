@@ -15,11 +15,10 @@
 - **Desktop vs Mobile:** Right-side (or start-aligned in RTL) slide-over drawer on desktop (`max-width: 460px`), bottom-sheet feel on mobile (`390px`), dismissible via backdrop click, close button, or `ESC`.
 - **Content flow:** Large hero dish image -> Title & Price -> Full EN/AR description & tags -> Size selector (when applicable) -> Optional per-item kitchen note (`"No onions, extra cheddar..."`) -> Quantity stepper (`- 1 +`) -> Full-width sticky primary CTA (`Add to Cart — 140 LE`).
 
-## 4. Cart Drawer & WhatsApp Checkout Flow
+## 4. Cart Drawer & Phone/Talabat Checkout Flow
 - **Zero-friction ordering:** Slide-over drawer showing item thumbnail, name, selected size, optional note preview, inline `- / + / Remove` stepper, and live subtotal.
 - **Empty state:** Warm, playful illustration/badge + `"Your bag is empty — explore the grill"` button that closes the drawer and scrolls smoothly to `#menu`.
-- **Checkout block:** Compact customer fields (`Name`, `Delivery Address` in Alexandria, optional `Order Note`), clear disclaimer (`"Final price confirmed on WhatsApp/phone."`), and two clear paths:
-  1. **Order via WhatsApp** (builds formatted EN or AR message matching active UI language and opens `wa.me/201018005862`).
+- **Checkout block:** Compact order notes, a clear disclaimer (`"Final price confirmed by phone/Talabat."`), and three clear paths: call `0221235750`, order on Talabat, or copy the clean order summary.
   2. **Order on Talabat** / **Call Hotline** (`0221235750`) fallback links.
 
 ## 5. Micro-interactions & Accessibility

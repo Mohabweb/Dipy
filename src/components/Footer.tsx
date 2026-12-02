@@ -1,4 +1,4 @@
-import { ArrowRight, Globe, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ArrowRight, Globe, MapPin, Phone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { BRAND } from '../config/brand';
 import { useTranslation } from '../i18n/useTranslation';
@@ -33,14 +33,9 @@ export function Footer() {
               </span>
             </a>
 
-            <a
-              href={BRAND.phones.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-pill btn-pill--orange"
-            >
-              <MessageCircle size={16} aria-hidden="true" />
-              <span>{t.footer.whatsappCta}</span>
+            <a href={BRAND.phones.landlineHref} className="btn-pill btn-pill--orange">
+              <Phone size={16} aria-hidden="true" />
+              <span>{t.footer.callLandline}</span>
             </a>
           </div>
         </div>
@@ -56,13 +51,11 @@ export function Footer() {
             </li>
             <li>
               <a
-                href={BRAND.phones.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={BRAND.phones.landlineHref}
                 className="footer-link"
               >
-                <MessageCircle size={16} aria-hidden="true" />
-                <span dir="ltr">{BRAND.phones.mobileDisplay}</span>
+                <Phone size={16} aria-hidden="true" />
+                <span dir="ltr">{BRAND.phones.landlineDisplay}</span>
               </a>
             </li>
           </ul>

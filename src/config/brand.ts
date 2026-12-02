@@ -15,10 +15,7 @@ export const BRAND = {
   },
   phones: {
     landlineDisplay: '0221235750',
-    landlineHref: 'tel:+20221235750',
-    mobileDisplay: '01018005862',
-    mobileHref: 'tel:+201018005862',
-    whatsappUrl: 'https://wa.me/201018005862'
+    landlineHref: 'tel:+20221235750'
   },
   links: {
     talabat: 'https://www.talabat.com/egypt/restaurant/746196/dipy-sidi-besher-bahary?aid=9982',
@@ -28,9 +25,10 @@ export const BRAND = {
   // TODO: Confirm exact daily opening/closing hours with the Dipy Burger team
   hours: {
     isPlaceholder: true,
-    en: 'Open daily · Call to confirm hours',
-    ar: 'مفتوح يومياً · اتصل لتأكيد المواعيد'
+    en: 'Call to confirm hours',
+    ar: 'اتصل لتأكيد المواعيد'
   },
+  ONLINE_ORDERING_ENABLED: false,
   currency: {
     en: 'LE',
     ar: 'ج.م'

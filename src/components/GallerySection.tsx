@@ -1,0 +1,5 @@
+import { Camera, Check, Flame } from 'lucide-react';
+import { useTranslation } from '../i18n/useTranslation';
+import './GallerySection.css';
+
+export function GallerySection() { const {lang}=useTranslation(); return <section className="gallery-section section-pad"><div className="container gallery-grid"><div className="gallery-photo"><img src="/images/gallery/dipy-instagram-food.webp" alt={lang==='ar'?'صورة من ديبي برجر':'Dipy Burger from Instagram'} /><span><Camera size={15}/> {lang==='ar'?'من صفحات ديبي':'FROM DIPY'}</span></div><div className="why-dipy"><span className="eyebrow">{lang==='ar'?'ليه ديبي؟':'WHY DIPY?'}</span><h2 className="display-title">{lang==='ar'?'لقمة لها شخصية.':'A BITE WITH ATTITUDE.'}</h2><ul><li><Check size={18}/>{lang==='ar'?'مكونات بيتي ١٠٠٪':'100% homemade ingredients'}</li><li><Flame size={18}/>{lang==='ar'?'مشوي على الفحم':'Charcoal grilled to order'}</li><li><Check size={18}/>{lang==='ar'?'صوصاتنا المميزة':'Signature sauces made in-house'}</li></ul></div></div></section> }

@@ -171,7 +171,7 @@ async function main() {
       <text x="80" y="310" fill="#FFF1DC" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="68">CHARCOAL GRILLED.</text>
       <text x="80" y="390" fill="#F47B20" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="56">MORE THAN JUST GRILL.</text>
       <text x="80" y="460" fill="#FFF1DC" font-family="Arial, sans-serif" font-weight="700" font-size="28">100% Homemade Burger &amp; Crispy Chicken</text>
-      <text x="80" y="510" fill="#FFF1DC" font-family="Arial, sans-serif" font-weight="600" font-size="24">Sidi Bishr Bahary, Alexandria · 0221235750 / 01018005862</text>
+      <text x="80" y="510" fill="#FFF1DC" font-family="Arial, sans-serif" font-weight="600" font-size="24">Sidi Bishr Bahary, Alexandria · 0221235750</text>
     </svg>
   `);
 
