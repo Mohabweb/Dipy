@@ -3,6 +3,7 @@ import { BrandLogo } from './BrandLogo';
 import { BRAND } from '../config/brand';
 import { useTranslation } from '../i18n/useTranslation';
 import './Footer.css';
+import { ReviewStrip } from './ReviewStrip';
 
 export function Footer() {
   const { lang, t, toggleLang } = useTranslation();
@@ -10,6 +11,7 @@ export function Footer() {
 
   return (
     <footer className="site-footer">
+      <ReviewStrip />
       <div className="container footer-grid">
         <div className="footer-brand">
           <div className="footer-brand__top">
