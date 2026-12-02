@@ -118,7 +118,6 @@ export function Hero() {
                     }
                     width={800}
                     height={900}
-                    fetchPriority="high"
                   />
                 </picture>
                 <span className="hero-hover-chip">
