@@ -1,0 +1,54 @@
+.rb-circular-text {
+  position: relative;
+  width: 122px;
+  height: 122px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  animation: rb-spin 18s linear infinite;
+  user-select: none;
+}
+
+.rb-circular-text:hover {
+  animation-duration: 7s;
+}
+
+.rb-circular-text__char {
+  position: absolute;
+  inset: 0;
+  text-align: center;
+  font-family: var(--font-display-en);
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+  pointer-events: none;
+}
+
+.rb-circular-text__svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.rb-circular-text__svg text {
+  font-family: var(--font-body-ar);
+  font-weight: 800;
+  font-size: 11px;
+  fill: var(--color-ink);
+}
+
+@keyframes rb-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-circular-text {
+    animation: none;
+  }
+}

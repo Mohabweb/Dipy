@@ -17,7 +17,23 @@
     "headlineLine1": "مشوي على الفحم.",
     "headlineLine2": "مغطس في الصوص.",
     "ctaPrimary": "اطلب من طلبات",
-    "ctaSecondary": "استكشف المنيو"
+    "ctaSecondary": "استكشف المنيو",
+    "stickerRing": "١٠٠٪ بيتي • مشوي على الفحم • ",
+    "stickerCenterTop": "غطّس",
+    "stickerCenterBottom": "في الصوص!",
+    "tiltTagTop": "مشوي",
+    "tiltTagBottom": "ع الفحم",
+    "featuredTitle": "ديب إن ديبي",
+    "featuredHook": "قطعتين برجر، بيكون وموتزاريلا مقلية!",
+    "featuredPrice": "٢١٠ ج.م",
+    "hoverHint": "غطّسها!",
+    "ticker": [
+      "مشوي على الفحم",
+      "١٠٠٪ بيتي",
+      "غطّسها في الصوص",
+      "مش مجرد جريل",
+      "دجاج مقرمش"
+    ]
   },
   "footer": {
     "headline": "مش مجرد جريل.",

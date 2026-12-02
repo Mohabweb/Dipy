@@ -1,0 +1,56 @@
+.sticker-seal {
+  position: relative;
+  width: 136px;
+  height: 136px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  filter: drop-shadow(0 5px 0 var(--color-ink));
+}
+
+.sticker-seal__shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sticker-seal__ring {
+  position: relative;
+  z-index: 2;
+}
+
+.sticker-seal__center {
+  position: absolute;
+  z-index: 3;
+  text-align: center;
+  font-family: var(--font-display);
+  color: var(--color-red);
+  line-height: 0.95;
+  font-size: 1.15rem;
+  transform: rotate(-8deg);
+  pointer-events: none;
+}
+
+.sticker-pill {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-cream);
+  color: var(--color-red);
+  border: 2.5px solid var(--color-ink);
+  border-radius: 18px;
+  padding: 8px 16px;
+  box-shadow: var(--shadow-poster-sm);
+  font-family: var(--font-display);
+  line-height: 1;
+  font-size: 1.05rem;
+  transform: rotate(10deg);
+  user-select: none;
+}
+
+html[dir='rtl'] .sticker-pill {
+  transform: rotate(-10deg);
+}

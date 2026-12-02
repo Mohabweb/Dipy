@@ -1,0 +1,20 @@
+.rb-scroll-velocity {
+  overflow: hidden;
+  width: 100%;
+  user-select: none;
+}
+
+.rb-scroll-velocity__track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.rb-scroll-velocity__copy {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 22px;
+  padding-inline-end: 22px;
+  white-space: nowrap;
+}

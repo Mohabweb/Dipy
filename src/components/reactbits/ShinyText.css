@@ -1,0 +1,38 @@
+.rb-shiny-text {
+  display: inline-block;
+  color: var(--shiny-base, var(--color-cream));
+  background: linear-gradient(
+    115deg,
+    var(--shiny-base, var(--color-cream)) 36%,
+    var(--shiny-shine, #ffd7a3) 50%,
+    var(--shiny-base, var(--color-cream)) 64%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rb-shine 4.2s linear infinite;
+}
+
+.rb-shiny-text--static {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  animation: none;
+}
+
+@keyframes rb-shine {
+  0% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-shiny-text {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    animation: none;
+  }
+}

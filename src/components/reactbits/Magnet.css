@@ -1,0 +1,8 @@
+.rb-magnet-wrap {
+  display: inline-block;
+}
+
+.rb-magnet-inner {
+  display: inline-block;
+  will-change: transform;
+}

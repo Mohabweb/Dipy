@@ -1,0 +1,328 @@
+.hero-wrapper {
+  padding-block: 18px 24px;
+}
+
+.hero-card {
+  position: relative;
+  background-color: var(--color-red);
+  color: var(--color-cream);
+  border-radius: var(--radius-hero);
+  border: var(--border-ink);
+  box-shadow: 0 10px 0 var(--color-ink);
+  padding: clamp(24px, 4.5vw, 48px) clamp(18px, 4vw, 44px) 0;
+  overflow: hidden;
+}
+
+/* Subtle warm glow behind the center burger */
+.hero-card::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-start: 42%;
+  width: min(560px, 90vw);
+  height: min(560px, 90vw);
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(244, 123, 32, 0.34) 0%, rgba(179, 11, 20, 0) 68%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-headline-wrap {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.hero-doodle {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 10px;
+  transform: rotate(-10deg);
+  filter: drop-shadow(0 4px 0 var(--color-ink));
+}
+
+html[dir='rtl'] .hero-doodle {
+  transform: rotate(10deg);
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 6.8vw, 5.4rem);
+  letter-spacing: 0.01em;
+}
+
+html[lang='ar'] .hero-title {
+  font-size: clamp(2.7rem, 7.2vw, 5.6rem);
+  line-height: 1.08;
+}
+
+.hero-stage {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 400px) 1fr;
+  align-items: center;
+  gap: 24px;
+  margin-block-start: 14px;
+  padding-block-end: 26px;
+}
+
+.hero-col-start {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.hero-bio {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgba(255, 241, 220, 0.94);
+  max-width: 34ch;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.hero-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-cream);
+  padding: 6px 4px;
+  border-bottom: 2px solid var(--color-orange);
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+html[lang='ar'] .hero-secondary-link {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.98rem;
+}
+
+.hero-secondary-link:hover {
+  color: var(--color-orange);
+}
+
+.hero-sticker-row {
+  margin-block-start: 4px;
+}
+
+/* Center burger showcase */
+.hero-center-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(290px, 34vw, 390px);
+}
+
+.hero-burger-frame {
+  position: relative;
+  width: clamp(250px, 30vw, 350px);
+  aspect-ratio: 8 / 9;
+  border-radius: 34px;
+  border: 3.5px solid var(--color-ink);
+  box-shadow: 0 12px 0 var(--color-ink), 0 24px 44px rgba(42, 5, 7, 0.45);
+  overflow: hidden;
+  background: var(--color-deep-red);
+  animation: hero-float 4.6s ease-in-out infinite;
+}
+
+.hero-burger-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-tilt-pill {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-end: -10px;
+  z-index: 6;
+}
+
+.hero-hover-chip {
+  --shiny-base: var(--color-ink);
+  --shiny-shine: var(--color-cream);
+  position: absolute;
+  inset-block-end: 14px;
+  inset-inline-start: 12px;
+  z-index: 6;
+  background: var(--color-orange);
+  color: var(--color-ink);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-pill);
+  padding: 5px 12px;
+  font-weight: 800;
+  font-size: 0.78rem;
+  box-shadow: var(--shadow-poster-sm);
+}
+
+/* End column floating info pill (Taste Mood style) */
+.hero-col-end {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-feature-pill {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  border: var(--border-ink);
+  border-radius: var(--radius-pill);
+  padding: 10px 18px 10px 10px;
+  box-shadow: var(--shadow-poster);
+  max-width: 320px;
+  transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease;
+}
+
+html[dir='rtl'] .hero-feature-pill {
+  padding: 10px 10px 10px 18px;
+}
+
+.hero-feature-pill:hover {
+  transform: translateY(-3px) rotate(-1deg);
+}
+
+.hero-feature-pill__img {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-ink);
+  flex-shrink: 0;
+}
+
+.hero-feature-pill__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--color-red);
+  line-height: 1.1;
+}
+
+.hero-feature-pill__hook {
+  margin: 3px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+
+.hero-feature-pill__price {
+  display: inline-block;
+  margin-block-start: 4px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  background: var(--color-orange);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-ink);
+}
+
+/* Ticker band at bottom of hero card */
+.hero-ticker-band {
+  position: relative;
+  z-index: 3;
+  margin-inline: -48px;
+  margin-block-end: 26px;
+  padding-block: 10px;
+  background: var(--color-deep-red);
+  border-block: 4px solid var(--color-orange);
+  box-shadow: 0 3px 0 var(--color-ink), 0 -3px 0 var(--color-ink);
+  transform: rotate(-1.4deg);
+}
+
+html[dir='rtl'] .hero-ticker-band {
+  transform: rotate(1.4deg);
+}
+
+.hero-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  color: var(--color-cream);
+}
+
+html[lang='ar'] .hero-ticker-item {
+  letter-spacing: 0;
+  font-size: 1.15rem;
+}
+
+.hero-ticker-dot {
+  color: var(--color-orange);
+  display: inline-flex;
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(1deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-stage {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 22px;
+  }
+
+  .hero-col-start {
+    align-items: center;
+    order: 2;
+  }
+
+  .hero-center-visual {
+    order: 1;
+  }
+
+  .hero-col-end {
+    justify-content: center;
+    order: 3;
+  }
+
+  .hero-ctas {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-card {
+    border-radius: 24px;
+    padding-inline: 16px;
+  }
+
+  .hero-tilt-pill {
+    inset-inline-end: 2px;
+    font-size: 0.9rem;
+  }
+
+  .hero-ticker-band {
+    margin-inline: -24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-burger-frame {
+    animation: none;
+  }
+}

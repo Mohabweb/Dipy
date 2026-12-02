@@ -17,7 +17,23 @@
     "headlineLine1": "CHARCOAL GRILLED.",
     "headlineLine2": "PROPERLY DIPPED.",
     "ctaPrimary": "Order on Talabat",
-    "ctaSecondary": "Explore menu"
+    "ctaSecondary": "Explore menu",
+    "stickerRing": "100% HOMEMADE • CHARCOAL GRILLED • ",
+    "stickerCenterTop": "DIP",
+    "stickerCenterBottom": "IT!",
+    "tiltTagTop": "CHARCOAL",
+    "tiltTagBottom": "GRILLED",
+    "featuredTitle": "DIP IN DIPY",
+    "featuredHook": "Double patty, bacon & fried mozzarella!",
+    "featuredPrice": "210 LE",
+    "hoverHint": "Dip it!",
+    "ticker": [
+      "CHARCOAL GRILLED",
+      "100% HOMEMADE",
+      "DIP IT!",
+      "MORE THAN JUST GRILL",
+      "CRISPY CHICKEN"
+    ]
   },
   "footer": {
     "headline": "MORE THAN JUST GRILL.",
